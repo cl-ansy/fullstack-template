@@ -10,9 +10,7 @@ export function Settings() {
         <div className="flex items-center justify-between">
           <div>
             <p className="font-medium">Free</p>
-            <p className="text-sm text-text-secondary">
-              0 of 10 items
-            </p>
+            <p className="text-sm text-text-secondary">0 of 10 items</p>
           </div>
           <button className="rounded-md bg-primary px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-primary-hover">
             Upgrade to Pro
