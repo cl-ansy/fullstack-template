@@ -1,0 +1,26 @@
+{
+  "name": "myapp",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "bun run --filter '@myapp/api' dev & bun run --filter '@myapp/web' dev",
+    "dev:api": "bun run --filter '@myapp/api' dev",
+    "dev:web": "bun run --filter '@myapp/web' dev",
+    "test": "bun test",
+    "typecheck": "bun run --filter '*' typecheck",
+    "db:generate": "bun run --filter '@myapp/api' db:generate",
+    "db:migrate": "bun run --filter '@myapp/api' db:migrate",
+    "lint": "eslint packages/",
+    "lint:fix": "eslint --fix packages/",
+    "format": "prettier --write 'packages/**/*.{ts,tsx,json,css}'",
+    "format:check": "prettier --check 'packages/**/*.{ts,tsx,json,css}'"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "prettier": "^3.8.1",
+    "typescript-eslint": "^8.57.1"
+  }
+}

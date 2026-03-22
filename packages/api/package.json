@@ -1,0 +1,26 @@
+{
+  "name": "@myapp/api",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --experimental-strip-types server.ts",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "@myapp/shared": "workspace:*",
+    "@fastify/cors": "^11.0.0",
+    "@supabase/supabase-js": "^2.49.0",
+    "drizzle-orm": "^0.39.0",
+    "fastify": "^5.0.0",
+    "postgres": "^3.4.0",
+    "stripe": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "drizzle-kit": "^0.30.0",
+    "typescript": "^5.7.0"
+  }
+}
